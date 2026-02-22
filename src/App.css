@@ -1,0 +1,378 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(to bottom, #9ba9eb, #c3caea);
+  height: 100vh;
+  padding: 8px;
+  overflow-y: auto;
+}
+.logo-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+}
+.app-logo {
+  height: 70px;
+  width: 150px;
+}
+.main-container-in-1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: #5763a5;
+  padding: 5px;
+}
+.container1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+.container1-1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  background-color: #454f84;
+  padding: 15px;
+}
+.heading-new-password {
+  font-size: 20px;
+  color: white;
+}
+.input-website-set {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background-color: white;
+}
+.img-website {
+  height: 30px;
+  width: 30px;
+}
+.input-website {
+  color: black;
+  width: 300px;
+}
+.input-username-set {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background-color: white;
+}
+.img-username {
+  height: 30px;
+  width: 30px;
+}
+.input-username {
+  color: black;
+  width: 300px;
+}
+.input-password-set {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background-color: white;
+}
+.img-password {
+  height: 30px;
+  width: 30px;
+}
+.input-password {
+  color: black;
+  width: 300px;
+}
+.button1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+}
+.btn {
+  background-color: blue;
+  color: white;
+  margin: 10px;
+  border: 0px;
+}
+.container1-2 {
+  display: flex;
+}
+.img-password-manager {
+  height: 300px;
+  width: 300px;
+}
+.main-container-in-2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #5763a5;
+  margin: 10px;
+  padding: 20px;
+}
+.passwords-search-set {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.passwords-count {
+  font-size: 30px;
+}
+.search-set {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+}
+.search-img {
+  height: 30px;
+}
+.search-input {
+  color: black;
+}
+.checkbox-main {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+}
+.checkbox {
+  height: 15px;
+  width: 15px;
+}
+.label {
+  font-size: 15px;
+}
+.passwords-set {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.empty-set {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.img-no-passwords {
+  height: 300px;
+  width: 400px;
+}
+.info-no-passwords {
+  font-size: 30px;
+}
+.ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 5px;
+}
+.list-set {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  border: 2px solid white;
+  border-color: white;
+  border-radius: 15px;
+  padding: 3px;
+}
+.img-letter {
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  font-size: 15px;
+}
+.list-ins {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #5763a5;
+  gap: 0px;
+}
+.website-name {
+  font-size: 15px;
+  color: white;
+}
+.username-name {
+  font-size: 15px;
+  color: white;
+}
+.password-name {
+  font-size: 15px;
+  color: white;
+}
+.img-stars {
+  height: 10px;
+  width: 15px;
+}
+.bin {
+  height: 20px;
+  background-color: #5763a5;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+.btn-bin {
+  margin: 0px;
+  padding: 0px;
+  gap: 0px;
+  border: none;
+  box-shadow: none;
+  outline: none;
+  height: 0px;
+}
+.heading-logo{
+  color: white;
+}
+
+@media screen and (max-width: 576px) {
+  .main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom, #9ba9eb, #c3caea);
+    height: 100vh;
+    padding: 8px;
+    overflow-y: auto;
+  }
+  .logo-container {
+    width: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    margin: 10px 0;
+    text-align: start;
+  }
+  .app-logo {
+    height: 45px;
+    width: 100px;
+    background-color: white;
+    padding: 5px;
+  }
+  .container1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+  }
+  .container1-2 {
+    order: -1;
+  }
+  .img-password-manager {
+    height: 20vh;
+    width: 35vw;
+  }
+  .main-container-in-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #5763a5;
+    margin: 10px;
+    padding: 5px;
+  }
+  .heading-new-password {
+    font-size: 10px;
+    color: white;
+  }
+  .img-website {
+    height: 15px;
+    width: 15px;
+  }
+  .input-website {
+    color: black;
+    width: 150px;
+  }
+  .img-username {
+    height: 15px;
+    width: 15px;
+  }
+  .input-username {
+    color: black;
+    width: 150px;
+  }
+
+  .img-password {
+    height: 15px;
+    width: 15px;
+  }
+  .input-password {
+    color: black;
+    width: 150px;
+  }
+  .passwords-count {
+    font-size: 15px;
+  }
+  .search-img {
+    height: 15px;
+  }
+  .checkbox {
+    height: 10px;
+    width: 10px;
+  }
+  .label {
+    font-size: 10px;
+  }
+  .img-no-passwords {
+    height: 100px;
+    width: 150px;
+  }
+  .info-no-passwords {
+    font-size: 20px;
+  }
+  .img-letter {
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    font-size: 8px;
+  }
+  .website-name {
+    font-size: 5px;
+    color: white;
+  }
+  .username-name {
+    font-size: 5px;
+    color: white;
+  }
+  .password-name {
+    font-size: 5px;
+    color: white;
+  }
+  .img-stars {
+    height: 5px;
+    width: 8px;
+  }
+  .bin {
+    height: 8px;
+    background-color: #5763a5;
+    border: none;
+    box-shadow: none;
+    outline: none;
+  }
+  .list-ins {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #5763a5;
+    gap: 0px;
+  }
+}
